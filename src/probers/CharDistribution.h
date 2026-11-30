@@ -60,7 +60,7 @@ protected:
     virtual int GetCode(const uint8_t str[2]) = 0;
 
     // The number of characters whose frequency order is less than 512
-    unsigned int mCategoryFrequency[2] = {0};
+    unsigned int mCategoryFrequency[8] = {0};
 
     // Total character encountered.
     unsigned int mTotalChars = 0;
