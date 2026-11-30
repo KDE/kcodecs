@@ -23,7 +23,7 @@ constexpr const auto orderToCategory(const std::array<const short, N> charOrder)
 {
     std::array<uint8_t, N> category;
     for (size_t i = 0; i < N; i++) {
-        category[i] = charOrder[i] < 512 ? 0 : 1;
+        category[i] = std::min(7, charOrder[i] / 256);
     }
 
     return category;
@@ -44,7 +44,7 @@ float CharDistributionAnalysis::GetConfidence()
         return SURE_NO;
     }
 
-    auto freqChars = mCategoryFrequency[0];
+    auto freqChars = mCategoryFrequency[0] + mCategoryFrequency[1];
     if (mTotalChars != freqChars) {
         float r = freqChars / ((mTotalChars - freqChars) * mTypicalDistributionRatio);
 
@@ -59,10 +59,16 @@ float CharDistributionAnalysis::GetConfidence()
 std::string CharDistributionAnalysis::StatusOutput()
 {
     return std::format( //
-        "{:1.3f} [Dist] [{} {} / {}]",
+        "{:1.3f} [Dist] [{} {} {} {} {} {} {} {} / {}]",
         GetConfidence(),
         mCategoryFrequency[0],
         mCategoryFrequency[1],
+        mCategoryFrequency[2],
+        mCategoryFrequency[3],
+        mCategoryFrequency[4],
+        mCategoryFrequency[5],
+        mCategoryFrequency[6],
+        mCategoryFrequency[7],
         mTotalChars);
 }
 
