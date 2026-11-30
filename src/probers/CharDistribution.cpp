@@ -16,6 +16,24 @@
 #define SURE_YES 0.99f
 #define SURE_NO 0.01f
 
+namespace
+{
+template<size_t N>
+constexpr const auto orderToCategory(const std::array<const short, N> charOrder)
+{
+    std::array<uint8_t, N> category;
+    for (size_t i = 0; i < N; i++) {
+        category[i] = charOrder[i] < 512 ? 0 : 1;
+    }
+
+    return category;
+}
+static constexpr auto EUCKRCodeCategory = orderToCategory(EUCKRCodeToFreqOrder);
+static constexpr auto Big5CodeCategory = orderToCategory(Big5CodeToFreqOrder);
+static constexpr auto GB2312CodeCategory = orderToCategory(GB2312CodeToFreqOrder);
+static constexpr auto JISCodeCategory = orderToCategory(JISCodeToFreqOrder);
+}
+
 namespace kencodingprober
 {
 // return confidence base on received data
@@ -26,8 +44,9 @@ float CharDistributionAnalysis::GetConfidence()
         return SURE_NO;
     }
 
-    if (mTotalChars != mFreqChars) {
-        float r = mFreqChars / ((mTotalChars - mFreqChars) * mTypicalDistributionRatio);
+    auto freqChars = mCategoryFrequency[0];
+    if (mTotalChars != freqChars) {
+        float r = freqChars / ((mTotalChars - freqChars) * mTypicalDistributionRatio);
 
         if (r < SURE_YES) {
             return r;
@@ -40,44 +59,40 @@ float CharDistributionAnalysis::GetConfidence()
 std::string CharDistributionAnalysis::StatusOutput()
 {
     return std::format( //
-        "{:1.3f} [Dist] [{} / {}]",
+        "{:1.3f} [Dist] [{} {} / {}]",
         GetConfidence(),
-        mFreqChars,
+        mCategoryFrequency[0],
+        mCategoryFrequency[1],
         mTotalChars);
 }
 
 EUCKRDistributionAnalysis::EUCKRDistributionAnalysis()
 {
-    mCharToFreqOrder = EUCKRCharToFreqOrder;
-    mTableSize = EUCKR_TABLE_SIZE;
+    mCodeToCategory = std::span{EUCKRCodeCategory.data(), EUCKRCodeCategory.size()};
     mTypicalDistributionRatio = EUCKR_TYPICAL_DISTRIBUTION_RATIO;
 }
 
 GB2312DistributionAnalysis::GB2312DistributionAnalysis()
 {
-    mCharToFreqOrder = GB2312CharToFreqOrder;
-    mTableSize = GB2312_TABLE_SIZE;
+    mCodeToCategory = std::span{GB2312CodeCategory.data(), GB2312CodeCategory.size()};
     mTypicalDistributionRatio = GB2312_TYPICAL_DISTRIBUTION_RATIO;
 }
 
 Big5DistributionAnalysis::Big5DistributionAnalysis()
 {
-    mCharToFreqOrder = Big5CharToFreqOrder;
-    mTableSize = BIG5_TABLE_SIZE;
+    mCodeToCategory = std::span{Big5CodeCategory.data(), Big5CodeCategory.size()};
     mTypicalDistributionRatio = BIG5_TYPICAL_DISTRIBUTION_RATIO;
 }
 
 SJISDistributionAnalysis::SJISDistributionAnalysis()
 {
-    mCharToFreqOrder = JISCharToFreqOrder;
-    mTableSize = JIS_TABLE_SIZE;
+    mCodeToCategory = std::span{JISCodeCategory.data(), JISCodeCategory.size()};
     mTypicalDistributionRatio = JIS_TYPICAL_DISTRIBUTION_RATIO;
 }
 
 EUCJPDistributionAnalysis::EUCJPDistributionAnalysis()
 {
-    mCharToFreqOrder = JISCharToFreqOrder;
-    mTableSize = JIS_TABLE_SIZE;
+    mCodeToCategory = std::span{JISCodeCategory.data(), JISCodeCategory.size()};
     mTypicalDistributionRatio = JIS_TYPICAL_DISTRIBUTION_RATIO;
 }
 }

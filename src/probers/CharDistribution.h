@@ -10,6 +10,7 @@
 #include "kcodecs_export.h"
 
 #include <cstdint>
+#include <span>
 #include <string>
 
 #define ENOUGH_DATA_THRESHOLD 256
@@ -31,10 +32,9 @@ public:
         if (code >= 0) {
             mTotalChars++;
             // code is valid
-            if ((unsigned int)code < mTableSize) {
-                if (mCharToFreqOrder[code] < 512) {
-                    mFreqChars++;
-                }
+            if (static_cast<size_t>(code) < mCodeToCategory.size()) {
+                auto category = mCodeToCategory[code];
+                mCategoryFrequency[category]++;
             }
         }
     }
@@ -60,16 +60,13 @@ protected:
     virtual int GetCode(const uint8_t str[2]) = 0;
 
     // The number of characters whose frequency order is less than 512
-    unsigned int mFreqChars = 0;
+    unsigned int mCategoryFrequency[2] = {0};
 
     // Total character encountered.
     unsigned int mTotalChars = 0;
 
-    // Mapping table to get frequency order from code (from GetCode())
-    const short *mCharToFreqOrder = nullptr;
-
-    // Size of above table
-    unsigned int mTableSize = 0;
+    // Mapping table to get frequency based category from code (from GetCode())
+    std::span<const uint8_t> mCodeToCategory;
 
     // This is a constant value varies from language to language, it is used in
     // calculating confidence. See my paper for further detail.
