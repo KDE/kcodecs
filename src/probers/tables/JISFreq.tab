@@ -16,14 +16,19 @@
  * 512  --> 0.92635
  * 1024 --> 0.97130
  * 2048 --> 0.99431
- *
- * Idea Distribution Ratio = 0.92635 / (1-0.92635) = 12.58
- * Random Distribution Ration = 512 / (2965+62+83+86-512) = 0.191
- *
- * Typical Distribution Ratio, 25% of IDR
  *****************************************************************************/
 
-#define JIS_TYPICAL_DISTRIBUTION_RATIO (float) 3.0
+static constexpr std::array<const float, 8> JISCategoryCDF
+{
+    0.85710, // [0, 255)
+    0.92635, // [256, 511)
+    0.955,   // [512, 767) (interpolated)
+    0.97130, // (768, 1023)
+    0.980,   // (1024, 1279) (interpolated)
+    0.986,   // (1280, 1535) (interpolated)
+    0.991,   // (1536, 1767) (interpolated)
+    0.99431, // (1768, 2047)
+};
 
 //Char to FreqOrder table ,
 

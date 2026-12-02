@@ -9,6 +9,7 @@
 
 #include "kcodecs_export.h"
 
+#include <array>
 #include <cstdint>
 #include <span>
 #include <string>
@@ -19,8 +20,15 @@ namespace kencodingprober
 {
 class KCODECS_NO_EXPORT CharDistributionAnalysis
 {
+    using CategoryCDF = std::array<const float, 8>;
+
 public:
-    CharDistributionAnalysis() = default;
+    CharDistributionAnalysis() = delete;
+    CharDistributionAnalysis(CategoryCDF cdf)
+        : mCategoryCDF(cdf)
+    {
+    }
+
     virtual ~CharDistributionAnalysis() = default;
 
     // Feed a character with known length
@@ -67,10 +75,7 @@ protected:
 
     // Mapping table to get frequency based category from code (from GetCode())
     std::span<const uint8_t> mCodeToCategory;
-
-    // This is a constant value varies from language to language, it is used in
-    // calculating confidence. See my paper for further detail.
-    float mTypicalDistributionRatio = 0.0f;
+    const std::array<const float, 8> mCategoryCDF = {};
 };
 
 class KCODECS_NO_EXPORT EUCKRDistributionAnalysis : public CharDistributionAnalysis

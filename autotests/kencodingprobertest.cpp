@@ -118,7 +118,6 @@ void KEncodingProberTest::testProbe()
         return;
     }
 
-    QEXPECT_FAIL("IBM866 intersecting with Big5 UDC", "IBM866 wrongly rejected in favor of Big5", Abort);
     QCOMPARE(ep.encoding().toLower(), encoding);
 
     QCOMPARE_GE(ep.confidence(), 0.2);

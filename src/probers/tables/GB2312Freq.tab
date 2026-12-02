@@ -14,14 +14,19 @@
  * 1024 --> 0.92  -- 0.13
  * 2048 --> 0.98  -- 0.06
  * 6768 --> 1.00  -- 0.02
- *
- * Idea Distribution Ratio = 0.79135/(1-0.79135) = 3.79
- * Random Distribution Ration = 512 / (3755 - 512) = 0.157
- *
- * Typical Distribution Ratio about 25% of Ideal one, still much higher that RDR
  *****************************************************************************/
 
-#define GB2312_TYPICAL_DISTRIBUTION_RATIO (float)0.9
+static constexpr std::array<const float, 8> GB2312CategoryCDF
+{
+    0.65,    // [0, 255) (estimated)
+    0.79,    // [256, 511)
+    0.87,    // [512, 767) (interpolated)
+    0.92,    // (768, 1023)
+    0.949,   // (1024, 1279) (interpolated)
+    0.962,   // (1280, 1535) (interpolated)
+    0.974,   // (1536, 1767) (interpolated)
+    0.98,    // (1768, 2047)
+};
 
 static constexpr std::array<const short, 3760> GB2312CodeToFreqOrder
 {
