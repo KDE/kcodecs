@@ -3,13 +3,14 @@
 # Toplica Tanaskovic <toptan@kde.org.yu>, 2003, 2004, 2005.
 # Chusslove Illich <caslav.ilic@gmx.net>, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015.
 # Dalibor Djuric <daliborddjuric@gmail.com>, 2009, 2010, 2011.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kcodecs5_qt\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2015-03-21 12:23+0100\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"PO-Revision-Date: 2026-12-01 11:28+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
 "MIME-Version: 1.0\n"
@@ -122,34 +123,23 @@ msgid "%1 ( %2 )"
 msgstr "%1 (%2)"
 
 #: kemailaddress.cpp:508
-#, fuzzy
-#| msgctxt "QObject|"
-#| msgid ""
-#| "The email address you entered is not valid because it contains more than "
-#| "one @. You will not create valid messages if you do not change your "
-#| "address."
 msgctxt "QObject|"
 msgid ""
 "The email address you entered is not valid because it contains more than one "
 "@.\n"
 "You will not create valid messages if you do not change your address."
 msgstr ""
-"Унета адреса е‑поште није правилна зато што садржи више од једног @. Морате "
-"је изменити да би поруке са њом састављене биле ваљане."
+"Унета адреса е‑поште није правилна зато што садржи више од једног @.\n"
+"Морате је изменити да би поруке са њом састављене биле ваљане."
 
 #: kemailaddress.cpp:514
-#, fuzzy
-#| msgctxt "QObject|"
-#| msgid ""
-#| "The email address you entered is not valid because it does not contain a "
-#| "@. You will not create valid messages if you do not change your address."
 msgctxt "QObject|"
 msgid ""
 "The email address you entered is not valid because it does not contain a @.\n"
 "You will not create valid messages if you do not change your address."
 msgstr ""
-"Унета адреса е‑поште није правилна зато што не садржи ниједно @. Морате је "
-"изменити да би поруке са њом састављене биле ваљане."
+"Унета адреса е‑поште није правилна зато што не садржи ниједно @.\n"
+"Морате је изменити да би поруке са њом састављене биле ваљане."
 
 #: kemailaddress.cpp:520
 msgctxt "QObject|"
@@ -210,20 +200,15 @@ msgid ""
 msgstr "Унета адреса е‑поште није правилна зато што садржи неочекивану запету."
 
 #: kemailaddress.cpp:548
-#, fuzzy
-#| msgctxt "QObject|"
-#| msgid ""
-#| "The email address you entered is not valid because it ended unexpectedly. "
-#| "This probably means you have used an escaping type character like a '\\' "
-#| "as the last character in your email address."
 msgctxt "QObject|"
 msgid ""
 "The email address you entered is not valid because it ended unexpectedly.\n"
 "This probably means you have used an escaping type character like a '\\' as "
 "the last character in your email address."
 msgstr ""
-"Унета адреса е‑поште није правилна зато што се прерано завршава. Вероватно "
-"сте употребили знак избегавања (попут \\) као последњи знак у адреси."
+"Унета адреса е‑поште није правилна зато што се прерано завршава.\n"
+"Вероватно сте употребили знак избегавања (попут \\) као последњи знак у "
+"адреси."
 
 #: kemailaddress.cpp:554
 msgctxt "QObject|"
@@ -258,19 +243,14 @@ msgid ""
 msgstr "Унета адреса е‑поште није правилна зато што садржи лоше приказно име."
 
 #: kemailaddress.cpp:571
-#, fuzzy
-#| msgctxt "QObject|"
-#| msgid ""
-#| "The email address you entered is not valid because it does not contain a "
-#| "'.'. You will not create valid messages if you do not change your address."
 msgctxt "QObject|"
 msgid ""
 "The email address you entered is not valid because it does not contain a "
 "'.'.\n"
 "You will not create valid messages if you do not change your address."
 msgstr ""
-"Унета адреса е‑поште није правилна зато што не садржи ниједну тачку. Морате "
-"је изменити да би поруке са њом састављене биле ваљане."
+"Унета адреса е‑поште није правилна зато што не садржи ниједну тачку.\n"
+"Морате је изменити да би поруке са њом састављене биле ваљане."
 
 #: kemailaddress.cpp:577
 msgctxt "QObject|"
@@ -279,20 +259,14 @@ msgstr "Непознат проблем са адресом е‑поште"
 
 # skip-rule: t-form
 #: kemailaddress.cpp:637
-#, fuzzy
-#| msgctxt "QObject|"
-#| msgid ""
-#| "The email address you entered is not valid because it does not seem to "
-#| "contain an actual email address, i.e. something of the form joe@example."
-#| "org."
 msgctxt "QObject|"
 msgid ""
 "The email address you entered is not valid.\n"
 "It does not seem to contain an actual email address, i.e. something of the "
 "form joe@example.org."
 msgstr ""
-"Унета адреса е‑поште није правилна зато што не наликује нечему што би се "
-"очекивало од нормалне адресе, нпр. нешто као pera@primer.org."
+"Унета адреса е‑поште није правилна.\n"
+"Изгледа да не садржи праву адресу е‑поште, нпр. нешто као pera@primer.org."
 
 #: kencodingprober.cpp:269 kencodingprober.cpp:310
 msgctxt "KEncodingProber|@item Text character set"
@@ -373,7 +347,3 @@ msgstr "тајландски"
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Arabic"
 msgstr "арапски"
-
-#~ msgctxt "KCharsets|@item Text character set"
-#~ msgid "Northern Saami"
-#~ msgstr "северни сами"
