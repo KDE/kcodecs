@@ -44,16 +44,21 @@ float CharDistributionAnalysis::GetConfidence()
         return SURE_NO;
     }
 
-    auto freqChars = mCategoryFrequency[0] + mCategoryFrequency[1];
-    if (mTotalChars != freqChars) {
-        float r = freqChars / ((mTotalChars - freqChars) * mTypicalDistributionRatio);
-
-        if (r < SURE_YES) {
-            return r;
-        }
+    float charCount = 0.0f;
+    float charWeight = 0.0f;
+    const auto cdfBins = mCategoryCDF.size();
+    for (size_t i = cdfBins; i > 0; i--) {
+        charCount += mCategoryFrequency[i - 1];
+        float invCDF = 1.0f - mCategoryCDF[i - 1];
+        // Add some bias, to reduce the effect of unlikely code points
+        invCDF += 0.100f;
+        charWeight += charCount / invCDF;
     }
-    // normalize confidence, (we don't want to be 100% sure)
-    return SURE_YES;
+
+    // Add bias to reduce confidence for low counts
+    float confidence = ((charCount + 0.1) * cdfBins) / (charWeight + 3.2);
+
+    return std::min(confidence, SURE_YES);
 }
 
 std::string CharDistributionAnalysis::StatusOutput()
@@ -73,32 +78,32 @@ std::string CharDistributionAnalysis::StatusOutput()
 }
 
 EUCKRDistributionAnalysis::EUCKRDistributionAnalysis()
+    : CharDistributionAnalysis(EUCKRCategoryCDF)
 {
     mCodeToCategory = std::span{EUCKRCodeCategory.data(), EUCKRCodeCategory.size()};
-    mTypicalDistributionRatio = EUCKR_TYPICAL_DISTRIBUTION_RATIO;
 }
 
 GB2312DistributionAnalysis::GB2312DistributionAnalysis()
+    : CharDistributionAnalysis(GB2312CategoryCDF)
 {
     mCodeToCategory = std::span{GB2312CodeCategory.data(), GB2312CodeCategory.size()};
-    mTypicalDistributionRatio = GB2312_TYPICAL_DISTRIBUTION_RATIO;
 }
 
 Big5DistributionAnalysis::Big5DistributionAnalysis()
+    : CharDistributionAnalysis(Big5CategoryCDF)
 {
     mCodeToCategory = std::span{Big5CodeCategory.data(), Big5CodeCategory.size()};
-    mTypicalDistributionRatio = BIG5_TYPICAL_DISTRIBUTION_RATIO;
 }
 
 SJISDistributionAnalysis::SJISDistributionAnalysis()
+    : CharDistributionAnalysis(JISCategoryCDF)
 {
     mCodeToCategory = std::span{JISCodeCategory.data(), JISCodeCategory.size()};
-    mTypicalDistributionRatio = JIS_TYPICAL_DISTRIBUTION_RATIO;
 }
 
 EUCJPDistributionAnalysis::EUCJPDistributionAnalysis()
+    : CharDistributionAnalysis(JISCategoryCDF)
 {
     mCodeToCategory = std::span{JISCodeCategory.data(), JISCodeCategory.size()};
-    mTypicalDistributionRatio = JIS_TYPICAL_DISTRIBUTION_RATIO;
 }
 }

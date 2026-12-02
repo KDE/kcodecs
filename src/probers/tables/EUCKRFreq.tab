@@ -13,14 +13,19 @@
  * 512  --> 0.986
  * 1024 --> 0.99944
  * 2048 --> 0.99999
- *
- * Idea Distribution Ratio = 0.98653 / (1-0.98653) = 73.24
- * Random Distribution Ration = 512 / (2350-512) = 0.279.
- *
- * Typical Distribution Ratio
  *****************************************************************************/
 
-#define EUCKR_TYPICAL_DISTRIBUTION_RATIO (float) 6.0
+static constexpr std::array<const float, 8> EUCKRCategoryCDF
+{
+    0.92,    // [0, 255)
+    0.986,   // [256, 511)
+    0.993,   // [512, 767) (interpolated)
+    0.99944, // (768, 1023)
+    0.99966, // (1024, 1279) (interpolated)
+    0.99977, // (1280, 1535) (interpolated)
+    0.99988, // (1536, 1767) (interpolated)
+    0.99999, // (1768, 2047)
+};
 
 //Char to FreqOrder table ,
 static constexpr std::array<const short, 2352> EUCKRCodeToFreqOrder
