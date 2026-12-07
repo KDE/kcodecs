@@ -7,8 +7,8 @@ msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2008-05-30 17:29+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
+"PO-Revision-Date: 2026-12-06 17:45+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
@@ -19,147 +19,99 @@ msgstr ""
 "X-Qt-Contexts: true\n"
 
 #: kcharsets.cpp:150
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Western European"
 msgctxt "KCharsets|@item Text character set"
 msgid "Western European"
-msgstr "Janubiy Yevropacha"
+msgstr "Ğarbiy Yevropa"
 
 #: kcharsets.cpp:156
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Central European"
 msgctxt "KCharsets|@item Text character set"
 msgid "Central European"
-msgstr "Markaziy Yevropacha"
+msgstr "Markaziy Yevropa"
 
 #: kcharsets.cpp:159
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Baltic"
 msgctxt "KCharsets|@item Text character set"
 msgid "Baltic"
-msgstr "Boltiqcha"
+msgstr "Boltiq"
 
 #: kcharsets.cpp:162
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "South-Eastern Europe"
 msgctxt "KCharsets|@item Text character set"
 msgid "South-Eastern Europe"
-msgstr "Janubi-sharqiy Yevropacha"
+msgstr "Janubi-Şarqiy Yevropa"
 
 #: kcharsets.cpp:165
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Turkish"
 msgctxt "KCharsets|@item Text character set"
 msgid "Turkish"
-msgstr "Turkcha"
+msgstr "Turkça"
 
 #: kcharsets.cpp:168
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Cyrillic"
 msgctxt "KCharsets|@item Text character set"
 msgid "Cyrillic"
-msgstr "Kirilcha"
+msgstr "Kirillça"
 
 #: kcharsets.cpp:174
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Chinese Traditional"
 msgctxt "KCharsets|@item Text character set"
 msgid "Chinese Traditional"
-msgstr "Anʼanaviy Xitoycha"
+msgstr "Anʼanaviy Xitoyça"
 
 #: kcharsets.cpp:177
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Chinese Simplified"
 msgctxt "KCharsets|@item Text character set"
 msgid "Chinese Simplified"
-msgstr "Soddalashtirilgan Xitoycha"
+msgstr "Soddalaştirilgan Xitoyça"
 
 #: kcharsets.cpp:181
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Korean"
 msgctxt "KCharsets|@item Text character set"
 msgid "Korean"
-msgstr "Koreyscha"
+msgstr "Koreysça"
 
 #: kcharsets.cpp:184
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Japanese"
 msgctxt "KCharsets|@item Text character set"
 msgid "Japanese"
-msgstr "Yaponcha"
+msgstr "Yaponça"
 
 #: kcharsets.cpp:188
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Greek"
 msgctxt "KCharsets|@item Text character set"
 msgid "Greek"
-msgstr "Yunoncha"
+msgstr "Yunonça"
 
 #: kcharsets.cpp:191
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Arabic"
 msgctxt "KCharsets|@item Text character set"
 msgid "Arabic"
-msgstr "Arabcha"
+msgstr "Arabça"
 
 #: kcharsets.cpp:194
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Hebrew"
 msgctxt "KCharsets|@item Text character set"
 msgid "Hebrew"
-msgstr "Yahudiycha"
+msgstr "Yahudiyça"
 
 #: kcharsets.cpp:199
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Thai"
 msgctxt "KCharsets|@item Text character set"
 msgid "Thai"
-msgstr "Taycha"
+msgstr "Tayça"
 
 #: kcharsets.cpp:202
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Unicode"
 msgctxt "KCharsets|@item Text character set"
 msgid "Unicode"
 msgstr "Yunikod"
 
 #: kcharsets.cpp:208
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Other"
 msgctxt "KCharsets|@item Text character set"
 msgid "Other"
-msgstr "Boshqa"
+msgstr "Boşqa"
 
 #: kcharsets.cpp:471
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "KCharsets|@item %1 character set, %2 encoding"
 msgid "%1 ( %2 )"
 msgstr "%1 ( %2 )"
 
 #: kcharsets.cpp:473
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "KCharsets|@item"
 msgid "Other encoding (%1)"
-msgstr "&Kodlash usulini tanlash"
+msgstr "Boşqa kodlaş (%1)"
 
 #: kcharsets.cpp:504
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "KCharsets|@item Text encoding: %1 character set, %2 encoding"
 msgid "%1 ( %2 )"
 msgstr "%1 ( %2 )"
@@ -171,6 +123,9 @@ msgid ""
 "@.\n"
 "You will not create valid messages if you do not change your address."
 msgstr ""
+"Siz kiritgan e-poçta manzili töğri emas, çunki unda bittadan ortiq @ belgisi "
+"bor.\n"
+"Agar manzilingizni özgartirmasangiz, töğri xabarlar yarata olmaysiz."
 
 #: kemailaddress.cpp:514
 msgctxt "QObject|"
@@ -178,25 +133,27 @@ msgid ""
 "The email address you entered is not valid because it does not contain a @.\n"
 "You will not create valid messages if you do not change your address."
 msgstr ""
+"Siz kiritgan e-poçta manzili töğri emas, çunki unda @ belgisi yöq.\n"
+"Agar manzilingizni özgartirmasangiz, töğri xabarlar yarata olmaysiz."
 
 #: kemailaddress.cpp:520
 msgctxt "QObject|"
 msgid "You have to enter something in the email address field."
-msgstr ""
+msgstr "E-poçta manzili maydoniga biror narsa kiritişingiz kerak."
 
 #: kemailaddress.cpp:522
 msgctxt "QObject|"
 msgid ""
 "The email address you entered is not valid because it does not contain a "
 "local part."
-msgstr ""
+msgstr "Siz kiritgan e-poçta manzili töğri emas, çunki unda mahalliy qism yöq."
 
 #: kemailaddress.cpp:526
 msgctxt "QObject|"
 msgid ""
 "The email address you entered is not valid because it does not contain a "
 "domain part."
-msgstr ""
+msgstr "Siz kiritgan e-poçta manzili töğri emas, çunki unda domen qismi yöq."
 
 #: kemailaddress.cpp:530
 msgctxt "QObject|"
@@ -204,13 +161,13 @@ msgid ""
 "The email address you entered is not valid because it contains unclosed "
 "comments/brackets."
 msgstr ""
+"Siz kiritgan e-poçta manzili töğri emas, çunki unda yopilmagan izohlar/"
+"qavslar bor."
 
 #: kemailaddress.cpp:534
-#, fuzzy
-#| msgid "The email address this bug report is sent to."
 msgctxt "QObject|"
 msgid "The email address you entered is valid."
-msgstr "Xato haqida xabar quyidagi manzilga joʻnatiladi."
+msgstr "Siz kiritgan e-poçta manzili töğri."
 
 #: kemailaddress.cpp:536
 msgctxt "QObject|"
@@ -218,6 +175,8 @@ msgid ""
 "The email address you entered is not valid because it contains an unclosed "
 "angle bracket."
 msgstr ""
+"Siz kiritgan e-poçta manzili töğri emas, çunki unda yopilmagan burçakli qavs "
+"bor."
 
 #: kemailaddress.cpp:540
 msgctxt "QObject|"
@@ -225,6 +184,8 @@ msgid ""
 "The email address you entered is not valid because it contains too many "
 "closing angle brackets."
 msgstr ""
+"Siz kiritgan e-poçta manzili töğri emas, çunki unda juda köp yopuvçi "
+"burçakli qavslar bor."
 
 #: kemailaddress.cpp:544
 msgctxt "QObject|"
@@ -232,6 +193,7 @@ msgid ""
 "The email address you have entered is not valid because it contains an "
 "unexpected comma."
 msgstr ""
+"Siz kiritgan e-poçta manzili töğri emas, çunki unda kutilmagan vergul bor."
 
 #: kemailaddress.cpp:548
 msgctxt "QObject|"
@@ -240,6 +202,9 @@ msgid ""
 "This probably means you have used an escaping type character like a '\\' as "
 "the last character in your email address."
 msgstr ""
+"Siz kiritgan e-poçta manzili töğri emas, çunki u kutilmaganda tugadi.\n"
+"Bu ehtimol e-poçta manzilingizning oxirgi belgisi sifatida '\\' kabi "
+"ekranlaş belgisidan foydalanganingizni bildiradi."
 
 #: kemailaddress.cpp:554
 msgctxt "QObject|"
@@ -247,6 +212,8 @@ msgid ""
 "The email address you entered is not valid because it contains quoted text "
 "which does not end."
 msgstr ""
+"Siz kiritgan e-poçta manzili töğri emas, çunki unda tugamaydigan qöştirnoqli "
+"matn bor."
 
 #: kemailaddress.cpp:558
 msgctxt "QObject|"
@@ -254,6 +221,8 @@ msgid ""
 "The email address you entered is not valid because it does not seem to "
 "contain an actual email address, i.e. something of the form joe@example.org."
 msgstr ""
+"Siz kiritgan e-poçta manzili töğri emas, çunki unda haqiqiy e-poçta manzili "
+"(masalan, joe@example.org şaklida) körinmayapti."
 
 #: kemailaddress.cpp:563
 msgctxt "QObject|"
@@ -261,6 +230,8 @@ msgid ""
 "The email address you entered is not valid because it contains an illegal "
 "character."
 msgstr ""
+"Siz kiritgan e-poçta manzili töğri emas, çunki unda ruxsat etilmagan belgi "
+"bor."
 
 #: kemailaddress.cpp:567
 msgctxt "QObject|"
@@ -268,6 +239,8 @@ msgid ""
 "The email address you have entered is not valid because it contains an "
 "invalid display name."
 msgstr ""
+"Siz kiritgan e-poçta manzili töğri emas, çunki unda yaroqsiz körsatiladigan "
+"nom bor."
 
 #: kemailaddress.cpp:571
 msgctxt "QObject|"
@@ -276,11 +249,13 @@ msgid ""
 "'.'.\n"
 "You will not create valid messages if you do not change your address."
 msgstr ""
+"Siz kiritgan e-poçta manzili töğri emas, çunki unda '.' belgisi yöq.\n"
+"Agar manzilingizni özgartirmasangiz, töğri xabarlar yarata olmaysiz."
 
 #: kemailaddress.cpp:577
 msgctxt "QObject|"
 msgid "Unknown problem with email address"
-msgstr ""
+msgstr "E-poçta manzili bilan nomaʼlum muammo"
 
 #: kemailaddress.cpp:637
 msgctxt "QObject|"
@@ -289,126 +264,88 @@ msgid ""
 "It does not seem to contain an actual email address, i.e. something of the "
 "form joe@example.org."
 msgstr ""
+"Siz kiritgan e-poçta manzili töğri emas.\n"
+"Unda haqiqiy e-poçta manzili (masalan, joe@example.org şaklida) körinmayapti."
 
 #: kencodingprober.cpp:269 kencodingprober.cpp:310
-#, fuzzy
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Disabled"
-msgstr "Tahrirlash mumkin"
+msgstr "Öçirilgan"
 
 #: kencodingprober.cpp:271 kencodingprober.cpp:313
-#, fuzzy
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Universal"
-msgstr "Oʻrnatish"
+msgstr "Universal"
 
 #: kencodingprober.cpp:273 kencodingprober.cpp:355
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Unicode"
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Unicode"
 msgstr "Yunikod"
 
 #: kencodingprober.cpp:275 kencodingprober.cpp:325
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Cyrillic"
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Cyrillic"
-msgstr "Kirilcha"
+msgstr "Kirillça"
 
 #: kencodingprober.cpp:277 kencodingprober.cpp:340
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Western European"
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Western European"
-msgstr "Janubiy Yevropacha"
+msgstr "Ğarbiy Yevropa"
 
 #: kencodingprober.cpp:279 kencodingprober.cpp:322
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Central European"
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Central European"
-msgstr "Markaziy Yevropacha"
+msgstr "Markaziy Yevropa"
 
 #: kencodingprober.cpp:281 kencodingprober.cpp:328
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Greek"
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Greek"
-msgstr "Yunoncha"
+msgstr "Yunonça"
 
 #: kencodingprober.cpp:283 kencodingprober.cpp:331
-#, fuzzy
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Hebrew"
-msgstr "Yahudiycha"
+msgstr "Yahudiyça"
 
 #: kencodingprober.cpp:285 kencodingprober.cpp:337
-#, fuzzy
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Turkish"
-msgstr "Turkcha"
+msgstr "Turkça"
 
 #: kencodingprober.cpp:287 kencodingprober.cpp:334
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Japanese"
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Japanese"
-msgstr "Yaponcha"
+msgstr "Yaponça"
 
 #: kencodingprober.cpp:289 kencodingprober.cpp:319
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Baltic"
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Baltic"
-msgstr "Boltiqcha"
+msgstr "Boltiq"
 
 #: kencodingprober.cpp:291 kencodingprober.cpp:343
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Chinese Traditional"
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Chinese Traditional"
-msgstr "Anʼanaviy Xitoycha"
+msgstr "Anʼanaviy Xitoyça"
 
 #: kencodingprober.cpp:293 kencodingprober.cpp:346
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Chinese Simplified"
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Chinese Simplified"
-msgstr "Soddalashtirilgan Xitoycha"
+msgstr "Soddalaştirilgan Xitoyça"
 
 #: kencodingprober.cpp:295 kencodingprober.cpp:349
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Korean"
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Korean"
-msgstr "Koreyscha"
+msgstr "Koreysça"
 
 #: kencodingprober.cpp:297 kencodingprober.cpp:352
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Thai"
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Thai"
-msgstr "Taycha"
+msgstr "Tayça"
 
 #: kencodingprober.cpp:299 kencodingprober.cpp:316
-#, fuzzy
-#| msgctxt "@item Text character set"
-#| msgid "Arabic"
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Arabic"
-msgstr "Arabcha"
+msgstr "Arabça"
 
 #, fuzzy
 #~| msgctxt "@item Text character set"
