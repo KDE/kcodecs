@@ -9,13 +9,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2024-02-09 19:29+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:30+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -45,7 +46,7 @@ msgstr "Baltu"
 #: kcharsets.cpp:162
 msgctxt "KCharsets|@item Text character set"
 msgid "South-Eastern Europe"
-msgstr "Dienvidaustrumu Eiropas"
+msgstr "Dienvidaustrumeiropas"
 
 #: kcharsets.cpp:165
 msgctxt "KCharsets|@item Text character set"
@@ -60,27 +61,27 @@ msgstr "Kirilica"
 #: kcharsets.cpp:174
 msgctxt "KCharsets|@item Text character set"
 msgid "Chinese Traditional"
-msgstr "Tradicionālais ķīniešu raksts"
+msgstr "Ķīniešu tradicionālā"
 
 #: kcharsets.cpp:177
 msgctxt "KCharsets|@item Text character set"
 msgid "Chinese Simplified"
-msgstr "Vienkāršotais ķīniešu raksts"
+msgstr "Ķīniešu vienkāršotā"
 
 #: kcharsets.cpp:181
 msgctxt "KCharsets|@item Text character set"
 msgid "Korean"
-msgstr "Korejiešu rakstība"
+msgstr "Korejiešu"
 
 #: kcharsets.cpp:184
 msgctxt "KCharsets|@item Text character set"
 msgid "Japanese"
-msgstr "Japāņu rakstība"
+msgstr "Japāņu"
 
 #: kcharsets.cpp:188
 msgctxt "KCharsets|@item Text character set"
 msgid "Greek"
-msgstr "Grieķu alfabēts"
+msgstr "Grieķu"
 
 #: kcharsets.cpp:191
 msgctxt "KCharsets|@item Text character set"
@@ -90,12 +91,12 @@ msgstr "Arābu"
 #: kcharsets.cpp:194
 msgctxt "KCharsets|@item Text character set"
 msgid "Hebrew"
-msgstr "Ebreju raksts"
+msgstr "Ebreju"
 
 #: kcharsets.cpp:199
 msgctxt "KCharsets|@item Text character set"
 msgid "Thai"
-msgstr "Taju raksts"
+msgstr "Taju"
 
 #: kcharsets.cpp:202
 msgctxt "KCharsets|@item Text character set"
@@ -141,7 +142,7 @@ msgid ""
 "The email address you entered is not valid because it does not contain a @.\n"
 "You will not create valid messages if you do not change your address."
 msgstr ""
-"Ievadītā e-pasta adrese nav derīga, jo nesatur simbolus @.\n"
+"Ievadītā e-pasta adrese nav derīga, jo nesatur @.\n"
 "Ja nenomainīsiet adresi, jums neizdosies izveidot derīgas vēstules."
 
 #: kemailaddress.cpp:520
@@ -162,7 +163,7 @@ msgctxt "QObject|"
 msgid ""
 "The email address you entered is not valid because it does not contain a "
 "domain part."
-msgstr "Ievadītā e-pasta adrese nav derīga, jo nesatur domēna daļu"
+msgstr "Ievadītā e-pasta adrese nav derīga, jo nesatur domēna daļu."
 
 #: kemailaddress.cpp:530
 msgctxt "QObject|"
@@ -210,7 +211,7 @@ msgid ""
 "the last character in your email address."
 msgstr ""
 "Ievadītā e-pasta adrese nav derīga, jo neparedzēti beidzas.\n"
-"Tas, var nozīmēt, ka kā e-pasta pēdējo rakstzīmi izmantojat atsoļa "
+"Tas var nozīmēt, ka kā e-pasta adreses pēdējo rakstzīmi izmantojāt atsoļa "
 "rakstzīmi, piemēram, „\\“."
 
 #: kemailaddress.cpp:554
@@ -305,12 +306,12 @@ msgstr "Centrāleiropas"
 #: kencodingprober.cpp:281 kencodingprober.cpp:328
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Greek"
-msgstr "Grieķu alfabēts"
+msgstr "Grieķu"
 
 #: kencodingprober.cpp:283 kencodingprober.cpp:331
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Hebrew"
-msgstr "Ebreju raksts"
+msgstr "Ebreju"
 
 #: kencodingprober.cpp:285 kencodingprober.cpp:337
 msgctxt "KEncodingProber|@item Text character set"
@@ -320,7 +321,7 @@ msgstr "Turku"
 #: kencodingprober.cpp:287 kencodingprober.cpp:334
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Japanese"
-msgstr "Japāņu rakstība"
+msgstr "Japāņu"
 
 #: kencodingprober.cpp:289 kencodingprober.cpp:319
 msgctxt "KEncodingProber|@item Text character set"
@@ -330,22 +331,22 @@ msgstr "Baltu"
 #: kencodingprober.cpp:291 kencodingprober.cpp:343
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Chinese Traditional"
-msgstr "Tradicionālais ķīniešu raksts"
+msgstr "Ķīniešu tradicionālā"
 
 #: kencodingprober.cpp:293 kencodingprober.cpp:346
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Chinese Simplified"
-msgstr "Vienkāršotais ķīniešu raksts"
+msgstr "Ķīniešu vienkāršotā"
 
 #: kencodingprober.cpp:295 kencodingprober.cpp:349
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Korean"
-msgstr "Korejiešu rakstība"
+msgstr "Korejiešu"
 
 #: kencodingprober.cpp:297 kencodingprober.cpp:352
 msgctxt "KEncodingProber|@item Text character set"
 msgid "Thai"
-msgstr "Taju raksts"
+msgstr "Taju"
 
 #: kencodingprober.cpp:299 kencodingprober.cpp:316
 msgctxt "KEncodingProber|@item Text character set"
