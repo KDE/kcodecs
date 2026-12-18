@@ -68,7 +68,7 @@ QByteArray utf8()
 }
 }
 
-Q_REQUIRED_RESULT
+[[nodiscard]]
 QByteArray updateEncodingCharset(const QByteArray &currentCharset, const QByteArray &nextCharset)
 {
     if (!nextCharset.isEmpty()) {
