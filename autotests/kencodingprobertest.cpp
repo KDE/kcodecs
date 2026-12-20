@@ -118,7 +118,6 @@ void KEncodingProberTest::testProbe()
         return;
     }
 
-    QEXPECT_FAIL("ASCII codepoints short UTF-8", "Short ASCII only detected as UTF16", Abort);
     QCOMPARE(ep.encoding().toLower(), encoding);
 
     QCOMPARE_GE(ep.confidence(), 0.2);

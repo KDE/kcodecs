@@ -152,14 +152,14 @@ float calculateBigEndian16(const std::array<float, 16> &corr)
 
     // confidence for 16 bit vs 8 bit / variable length encoding
     // ~ 1.0 for 16 bit, ~ 0.5 for 8 bit
-    float combinedSimilarity = (corr[2] + corr[7]) <= 0.0f ? 0.0f : //
+    const float combinedSimilarity = (corr[2] + corr[7]) <= 0.0f ? 0.0f : //
         (corr[2] + corr[7]) / (corr[2] + corr[7] + (crossSum * 2.0f));
 
     // Normalize to [-1.0...1.0] for 16 bit little ... 16 bit big endian
-    if (evenSum > oddSum) {
-        return (2.0f * combinedSimilarity - 1.0f);
+    if (evenSum > oddSum) { // big endian
+        return std::max(0.0f, (2.0f * combinedSimilarity - 1.0f));
     } else {
-        return (-2.0f * combinedSimilarity + 1.0f);
+        return std::min(0.0f, (-2.0f * combinedSimilarity + 1.0f));
     }
 }
 
