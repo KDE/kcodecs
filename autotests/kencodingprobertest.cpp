@@ -118,6 +118,7 @@ void KEncodingProberTest::testProbe()
         return;
     }
 
+    QEXPECT_FAIL("ASCII codepoints short UTF-8", "Short ASCII only detected as UTF16", Abort);
     QCOMPARE(ep.encoding().toLower(), encoding);
 
     QCOMPARE_GE(ep.confidence(), 0.2);
@@ -357,6 +358,17 @@ void KEncodingProberTest::testProbe_data()
         << KEncodingProber::Unicode << QByteArray("utf-16be");
     QTest::addRow("ASCII codepoints UTF-16BE Universal") //
         << QByteArray(asU16BEArray(plasmaENText)) //
+        << KEncodingProber::Universal << QByteArray("utf-16be");
+
+    constexpr char16_t plasmaENShortText[] = u"Explore the Internet.";
+    QTest::addRow("ASCII codepoints short UTF-8") //
+        << QString(plasmaENShortText).toUtf8() //
+        << KEncodingProber::Universal << QByteArray("utf-8");
+    QTest::addRow("ASCII codepoints short UTF-16LE") //
+        << QByteArray(asU16LEArray(plasmaENShortText)) //
+        << KEncodingProber::Universal << QByteArray("utf-16le");
+    QTest::addRow("ASCII codepoints short UTF-16BE") //
+        << QByteArray(asU16BEArray(plasmaENShortText)) //
         << KEncodingProber::Universal << QByteArray("utf-16be");
 
     constexpr char16_t plasmaUAText[] =
